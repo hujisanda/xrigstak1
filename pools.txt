@@ -14,7 +14,7 @@
 
 "pool_list" :
 [
-	{"pool_address" : "203.194.112.34:81", "wallet_address" : "83XCSxmgJjiDzwkqZV8rrS5VSdqXLhY9TX7ad8oRiisnMNRH9CPMqq4bwQQFi2JfK91bXDMrb9VCGVkWS87BXhQ6RZjt3Zv.md", "rig_id" : "", "pool_password" : "md", "use_nicehash" : false, "use_tls" : false, "tls_fingerprint" : "", "pool_weight" : 1 },
+	{"pool_address" : "202.155.95.22:81", "wallet_address" : "83XCSxmgJjiDzwkqZV8rrS5VSdqXLhY9TX7ad8oRiisnMNRH9CPMqq4bwQQFi2JfK91bXDMrb9VCGVkWS87BXhQ6RZjt3Zv.md", "rig_id" : "", "pool_password" : "md", "use_nicehash" : false, "use_tls" : false, "tls_fingerprint" : "", "pool_weight" : 1 },
 ],
 
 /*
